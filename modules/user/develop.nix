@@ -19,6 +19,7 @@ in
 
   home.packages = with pkgs; [
     godot
+    netcat-openbsd
 
     # Go
     gcc

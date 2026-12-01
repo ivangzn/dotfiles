@@ -17,3 +17,12 @@ timeout = 120
 [language-server.jdtls.config]
 java.inlayHints.parameterNames.enabled = "all"
 extendedClientCapabilities.classFileContentsSupport = true
+
+[language-server.godot]
+command = "nc"
+args = [ "localhost", "6005" ]
+
+[[language]]
+name = "gdscript"
+language-servers = [ "godot" ]
+indent = { tab-width = 4, unit = "\t" }
