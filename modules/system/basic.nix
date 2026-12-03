@@ -20,6 +20,7 @@
     qimgv
     cobang
     gnome-disk-utility
+    qbittorrent
 
     # Audio
     pavucontrol
