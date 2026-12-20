@@ -27,6 +27,9 @@ in
     gotools
     delve
 
+    # Rust (toolchain: `rustup default stable`, LSP: `rustup component add rust-analyzer`)
+    rustup
+
     # Java
     jdt-language-server
     gradle
@@ -39,6 +42,7 @@ in
 
   home.sessionPath = [
     "$HOME/go/bin"
+    "$HOME/.cargo/bin"
   ];
 
   programs.npm = {
