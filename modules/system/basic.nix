@@ -28,6 +28,7 @@
 
     # Video
     parabolic
+    ffmpeg
 
     # Extra
     inputs.gslapper.packages.${stdenv.hostPlatform.system}.gslapper

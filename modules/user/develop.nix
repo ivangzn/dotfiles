@@ -27,6 +27,9 @@ in
     gotools
     delve
 
+    # Python
+    python315
+
     # Rust (toolchain: `rustup default stable`, LSP: `rustup component add rust-analyzer`)
     rustup
 
@@ -73,6 +76,13 @@ in
       set -as terminal-features ',*:RGB'
       set -as terminal-overrides ',*:Tc'
     '';
+  };
+
+  programs.uv = {
+    enable = true;
+    settings = {
+      python-preference = "only-system";
+    };
   };
 
   programs.helix = {
