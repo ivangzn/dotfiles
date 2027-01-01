@@ -21,6 +21,10 @@
     cobang
     gnome-disk-utility
     qbittorrent
+    wtype
+
+    # Voice to text
+    handy
 
     # Audio
     pavucontrol

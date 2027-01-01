@@ -944,6 +944,7 @@ binds {
     Mod+A { spawn "firefox"; }
     Mod+Z { spawn "vesktop"; }
     Mod+G { set-column-width "2560"; }
+    Mod+P repeat=false { spawn-sh "handy --toggle-transcription"; }
 }
 
 
